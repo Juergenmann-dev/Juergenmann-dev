@@ -11,6 +11,7 @@ Ich komme nicht aus dem Hörsaal, sondern aus Produktion und Lager, und baue Sof
 
 | Projekt | Worum es geht | Technik |
 |---|---|---|
+| **[Portfolio: das Haus](https://portfolio.mann-erz.de)** | Ein altes Haus, in jedem Zimmer steckt ein Projekt zum Ausprobieren. | HTML, CSS, JavaScript, Blender |
 | **[KAILY](https://github.com/Juergenmann-dev/Kaily-Beta)** | Epilepsie-Begleiter für Familien: Anfallstagebuch, Medikamente, SOS mit Standort, Uhr-App. Entstanden aus dem Alltag mit meinem Enkel. | Swift/SwiftUI, watchOS, HealthKit · Android (Java), Wear OS · Firebase |
 | **L.E.A.** | Lokaler Eltern-Assistent: Familienboard für die Küche mit Kalender, Stundenplänen, Bus, Lichtsteuerung und Sprachsteuerung. Läuft komplett im eigenen Haus, ohne Cloud-Konto. | React, Vite, Python, Home Assistant, Matter |
 | **tagesnest-online.de** | Websites und Verwaltung für Kindertagespflege: Anfragen, Kinder, Verträge und Formulare. Produktiv im Einsatz. | Progressive Web App, Firebase |
@@ -26,6 +27,6 @@ Einige Repositories sind privat, weil echte Nutzer- und Gesundheitsdaten im Spie
 
 ### Kontakt
 
-📫 juergen@mann-erz.de · [LinkedIn](https://www.linkedin.com/in/juergen-mann-j19830720/) · [Lebenslauf](https://juergenmann-dev.github.io/)
+📫 juergen@mann-erz.de · [LinkedIn](https://www.linkedin.com/in/juergen-mann-j19830720/) · [Portfolio](https://portfolio.mann-erz.de) · [Lebenslauf](https://juergenmann-dev.github.io/)
 
 <sub>Die Übungsprojekte aus meiner Qualifizierung am Syntax Institut (2025/2026) liegen weiter unten in der Liste.</sub>
